@@ -2,7 +2,7 @@
 
 This page displays information about the latest data releases for the NOCTURN X-ray project.
 
-**Last Updated:** 2026-11-29 12:02:14 UTC
+**Last Updated:** 2026-11-29 18:01:49 UTC
 
 ## Summary Statistics
 
