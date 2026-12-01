@@ -1,0 +1,18 @@
+2026-12-01 00:20:36,519 - INFO - Initialized collector with output directory: data/2026-12-01_00-20-36
+2026-12-01 00:20:36,519 - INFO - Processing page 1 via API
+2026-12-01 00:20:36,978 - ERROR - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-01 00:20:36,978 - INFO - Processing page 1 via API
+2026-12-01 00:20:37,064 - ERROR - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-01 00:20:37,065 - INFO - Processing page 1 via API
+2026-12-01 00:20:37,149 - ERROR - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-01 00:20:37,149 - INFO - Processing page 1 via API
+2026-12-01 00:20:37,234 - ERROR - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-01 00:20:37,234 - INFO - Processing page 1 via API
+2026-12-01 00:20:37,319 - ERROR - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-01 00:20:37,319 - INFO - Analysis complete:
+2026-12-01 00:20:37,319 - INFO - - Existing records: 0
+2026-12-01 00:20:37,319 - INFO - - New records: 0
+2026-12-01 00:20:37,320 - INFO - - Modified records: 0
+2026-12-01 00:20:37,320 - INFO - - Removed records: 0
+2026-12-01 00:20:37,320 - ERROR - Error saving data: No records to save - aborting to prevent data loss
+2026-12-01 00:20:37,320 - ERROR - Error in monthly collection: No records to save - aborting to prevent data loss
