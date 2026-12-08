@@ -1,0 +1,22 @@
+2026-12-08 00:22:06,969 - Data directory: data/2026-12-08_00-22-05
+2026-12-08 00:22:06,969 - Output directory: data/2026-12-08_00-22-05
+2026-12-08 00:22:06,969 - Fetch all mode: True
+2026-12-08 00:22:06,970 - Using data directory: data/2026-12-08_00-22-05
+2026-12-08 00:22:06,970 - Looking for previous data in: data
+2026-12-08 00:22:06,983 - Loading previous data from: data/2025-10-06_01-28-33/morphosource_data_complete.json
+2026-12-08 00:22:07,446 - Loaded 108782 records from previous data file
+2026-12-08 00:22:07,446 - Latest stored record ID: 000781814
+2026-12-08 00:22:07,446 - Previous record count: 108782
+2026-12-08 00:22:07,446 - === FULL FETCH MODE: Collecting all records from all pages ===
+2026-12-08 00:22:07,446 - Fetching page 1 via API
+2026-12-08 00:22:07,939 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 1/5)
+2026-12-08 00:22:12,944 - Fetching page 1 via API
+2026-12-08 00:22:13,023 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 2/5)
+2026-12-08 00:22:18,028 - Fetching page 1 via API
+2026-12-08 00:22:18,105 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 3/5)
+2026-12-08 00:22:23,110 - Fetching page 1 via API
+2026-12-08 00:22:23,187 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 4/5)
+2026-12-08 00:22:28,193 - Fetching page 1 via API
+2026-12-08 00:22:28,269 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 5/5)
+2026-12-08 00:22:28,269 - Error getting records: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-08 00:22:28,269 - Error in daily check: Network error: Expecting value: line 1 column 1 (char 0)
