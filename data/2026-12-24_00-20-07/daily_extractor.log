@@ -1,0 +1,342 @@
+2026-12-24 00:20:09,505 - Data directory: data/2026-12-24_00-20-07
+2026-12-24 00:20:09,505 - Output directory: data/2026-12-24_00-20-07
+2026-12-24 00:20:09,505 - Fetch all mode: True
+2026-12-24 00:20:09,505 - Using data directory: data/2026-12-24_00-20-07
+2026-12-24 00:20:09,505 - Looking for previous data in: data
+2026-12-24 00:20:09,516 - Loading previous data from: data/2025-10-06_01-28-33/morphosource_data_complete.json
+2026-12-24 00:20:09,900 - Loaded 108782 records from previous data file
+2026-12-24 00:20:09,901 - Latest stored record ID: 000781814
+2026-12-24 00:20:09,901 - Previous record count: 108782
+2026-12-24 00:20:09,901 - === FULL FETCH MODE: Collecting all records from all pages ===
+2026-12-24 00:20:09,901 - Fetching page 1 via API
+2026-12-24 00:20:10,450 - API error on page 1: Network error: Expecting value: line 1 column 1 (char 0) (error 1/5)
+2026-12-24 00:20:15,455 - Fetching page 1 via API
+2026-12-24 00:20:17,944 - Fetching page 2 via API
+2026-12-24 00:20:20,437 - Fetching page 3 via API
+2026-12-24 00:20:22,883 - Fetching page 4 via API
+2026-12-24 00:20:25,428 - Fetching page 5 via API
+2026-12-24 00:20:25,916 - Progress - Page: 5, Total records: 50
+2026-12-24 00:20:27,918 - Fetching page 6 via API
+2026-12-24 00:20:30,417 - Fetching page 7 via API
+2026-12-24 00:20:32,879 - Fetching page 8 via API
+2026-12-24 00:20:35,434 - Fetching page 9 via API
+2026-12-24 00:20:37,907 - Fetching page 10 via API
+2026-12-24 00:20:38,432 - Progress - Page: 10, Total records: 100
+2026-12-24 00:20:40,434 - Fetching page 11 via API
+2026-12-24 00:20:43,131 - Fetching page 12 via API
+2026-12-24 00:20:45,647 - Fetching page 13 via API
+2026-12-24 00:20:48,163 - Fetching page 14 via API
+2026-12-24 00:20:50,634 - Fetching page 15 via API
+2026-12-24 00:20:51,094 - Progress - Page: 15, Total records: 150
+2026-12-24 00:20:53,096 - Fetching page 16 via API
+2026-12-24 00:20:55,599 - Fetching page 17 via API
+2026-12-24 00:20:58,055 - Fetching page 18 via API
+2026-12-24 00:21:00,528 - Fetching page 19 via API
+2026-12-24 00:21:03,051 - Fetching page 20 via API
+2026-12-24 00:21:03,535 - Progress - Page: 20, Total records: 200
+2026-12-24 00:21:05,538 - Fetching page 21 via API
+2026-12-24 00:21:08,010 - Fetching page 22 via API
+2026-12-24 00:21:10,548 - Fetching page 23 via API
+2026-12-24 00:21:13,100 - Fetching page 24 via API
+2026-12-24 00:21:15,636 - Fetching page 25 via API
+2026-12-24 00:21:16,147 - Progress - Page: 25, Total records: 250
+2026-12-24 00:21:18,149 - Fetching page 26 via API
+2026-12-24 00:21:20,606 - Fetching page 27 via API
+2026-12-24 00:21:23,198 - Fetching page 28 via API
+2026-12-24 00:21:25,720 - Fetching page 29 via API
+2026-12-24 00:21:28,183 - Fetching page 30 via API
+2026-12-24 00:21:28,702 - Progress - Page: 30, Total records: 300
+2026-12-24 00:21:30,704 - Fetching page 31 via API
+2026-12-24 00:21:33,233 - Fetching page 32 via API
+2026-12-24 00:21:35,733 - Fetching page 33 via API
+2026-12-24 00:21:38,460 - Fetching page 34 via API
+2026-12-24 00:21:41,132 - Fetching page 35 via API
+2026-12-24 00:21:41,676 - Progress - Page: 35, Total records: 350
+2026-12-24 00:21:43,679 - Fetching page 36 via API
+2026-12-24 00:21:46,141 - Fetching page 37 via API
+2026-12-24 00:21:48,623 - Fetching page 38 via API
+2026-12-24 00:21:51,210 - Fetching page 39 via API
+2026-12-24 00:21:53,744 - Fetching page 40 via API
+2026-12-24 00:21:54,268 - Progress - Page: 40, Total records: 400
+2026-12-24 00:21:56,269 - Fetching page 41 via API
+2026-12-24 00:21:58,773 - Fetching page 42 via API
+2026-12-24 00:22:01,378 - Fetching page 43 via API
+2026-12-24 00:22:03,956 - Fetching page 44 via API
+2026-12-24 00:22:06,403 - Fetching page 45 via API
+2026-12-24 00:22:06,904 - Progress - Page: 45, Total records: 450
+2026-12-24 00:22:08,906 - Fetching page 46 via API
+2026-12-24 00:22:11,506 - Fetching page 47 via API
+2026-12-24 00:22:14,043 - Fetching page 48 via API
+2026-12-24 00:22:16,585 - Fetching page 49 via API
+2026-12-24 00:22:19,191 - Fetching page 50 via API
+2026-12-24 00:22:19,765 - Progress - Page: 50, Total records: 500
+2026-12-24 00:22:21,767 - Fetching page 51 via API
+2026-12-24 00:22:24,270 - Fetching page 52 via API
+2026-12-24 00:22:26,788 - Fetching page 53 via API
+2026-12-24 00:22:29,268 - Fetching page 54 via API
+2026-12-24 00:22:31,804 - Fetching page 55 via API
+2026-12-24 00:22:32,283 - Progress - Page: 55, Total records: 550
+2026-12-24 00:22:34,285 - Fetching page 56 via API
+2026-12-24 00:22:36,712 - Fetching page 57 via API
+2026-12-24 00:22:39,309 - Fetching page 58 via API
+2026-12-24 00:22:41,848 - Fetching page 59 via API
+2026-12-24 00:22:44,372 - Fetching page 60 via API
+2026-12-24 00:22:44,835 - Progress - Page: 60, Total records: 600
+2026-12-24 00:22:46,837 - Fetching page 61 via API
+2026-12-24 00:22:49,478 - Fetching page 62 via API
+2026-12-24 00:22:51,994 - Fetching page 63 via API
+2026-12-24 00:22:54,547 - Fetching page 64 via API
+2026-12-24 00:22:57,121 - Fetching page 65 via API
+2026-12-24 00:22:57,663 - Progress - Page: 65, Total records: 650
+2026-12-24 00:22:59,665 - Fetching page 66 via API
+2026-12-24 00:23:02,115 - Fetching page 67 via API
+2026-12-24 00:23:04,650 - Fetching page 68 via API
+2026-12-24 00:23:07,226 - Fetching page 69 via API
+2026-12-24 00:23:09,691 - Fetching page 70 via API
+2026-12-24 00:23:10,311 - Progress - Page: 70, Total records: 700
+2026-12-24 00:23:12,313 - Fetching page 71 via API
+2026-12-24 00:23:14,798 - Fetching page 72 via API
+2026-12-24 00:23:17,272 - Fetching page 73 via API
+2026-12-24 00:23:19,834 - Fetching page 74 via API
+2026-12-24 00:23:22,605 - Fetching page 75 via API
+2026-12-24 00:23:23,273 - Progress - Page: 75, Total records: 750
+2026-12-24 00:23:25,275 - Fetching page 76 via API
+2026-12-24 00:23:27,824 - Fetching page 77 via API
+2026-12-24 00:23:30,279 - Fetching page 78 via API
+2026-12-24 00:23:32,925 - Fetching page 79 via API
+2026-12-24 00:23:35,414 - Fetching page 80 via API
+2026-12-24 00:23:35,883 - Progress - Page: 80, Total records: 800
+2026-12-24 00:23:37,885 - Fetching page 81 via API
+2026-12-24 00:23:40,318 - Fetching page 82 via API
+2026-12-24 00:23:42,810 - Fetching page 83 via API
+2026-12-24 00:23:45,471 - Fetching page 84 via API
+2026-12-24 00:23:48,055 - Fetching page 85 via API
+2026-12-24 00:23:48,607 - Progress - Page: 85, Total records: 850
+2026-12-24 00:23:50,609 - Fetching page 86 via API
+2026-12-24 00:23:53,154 - Fetching page 87 via API
+2026-12-24 00:23:55,651 - Fetching page 88 via API
+2026-12-24 00:23:58,230 - Fetching page 89 via API
+2026-12-24 00:24:00,711 - Fetching page 90 via API
+2026-12-24 00:24:01,185 - Progress - Page: 90, Total records: 900
+2026-12-24 00:24:03,187 - Fetching page 91 via API
+2026-12-24 00:24:05,696 - Fetching page 92 via API
+2026-12-24 00:24:08,279 - Fetching page 93 via API
+2026-12-24 00:24:10,795 - Fetching page 94 via API
+2026-12-24 00:24:13,238 - Fetching page 95 via API
+2026-12-24 00:24:13,768 - Progress - Page: 95, Total records: 950
+2026-12-24 00:24:15,770 - Fetching page 96 via API
+2026-12-24 00:24:18,265 - Fetching page 97 via API
+2026-12-24 00:24:20,773 - Fetching page 98 via API
+2026-12-24 00:24:23,311 - Fetching page 99 via API
+2026-12-24 00:24:25,777 - Fetching page 100 via API
+2026-12-24 00:24:26,266 - Progress - Page: 100, Total records: 1000
+2026-12-24 00:24:28,268 - Fetching page 101 via API
+2026-12-24 00:24:30,757 - Fetching page 102 via API
+2026-12-24 00:24:33,219 - Fetching page 103 via API
+2026-12-24 00:24:35,792 - Fetching page 104 via API
+2026-12-24 00:24:38,337 - Fetching page 105 via API
+2026-12-24 00:24:38,788 - Progress - Page: 105, Total records: 1050
+2026-12-24 00:24:40,790 - Fetching page 106 via API
+2026-12-24 00:24:43,252 - Fetching page 107 via API
+2026-12-24 00:24:45,697 - Fetching page 108 via API
+2026-12-24 00:24:48,347 - Fetching page 109 via API
+2026-12-24 00:24:50,824 - Fetching page 110 via API
+2026-12-24 00:24:51,342 - Progress - Page: 110, Total records: 1100
+2026-12-24 00:24:53,344 - Fetching page 111 via API
+2026-12-24 00:24:55,832 - Fetching page 112 via API
+2026-12-24 00:24:58,342 - Fetching page 113 via API
+2026-12-24 00:25:00,852 - Fetching page 114 via API
+2026-12-24 00:25:03,417 - Fetching page 115 via API
+2026-12-24 00:25:04,012 - Progress - Page: 115, Total records: 1150
+2026-12-24 00:25:06,014 - Fetching page 116 via API
+2026-12-24 00:25:08,482 - Fetching page 117 via API
+2026-12-24 00:25:10,948 - Fetching page 118 via API
+2026-12-24 00:25:13,500 - Fetching page 119 via API
+2026-12-24 00:25:16,130 - Fetching page 120 via API
+2026-12-24 00:25:16,606 - Progress - Page: 120, Total records: 1200
+2026-12-24 00:25:18,608 - Fetching page 121 via API
+2026-12-24 00:25:21,131 - Fetching page 122 via API
+2026-12-24 00:25:23,642 - Fetching page 123 via API
+2026-12-24 00:25:26,423 - Fetching page 124 via API
+2026-12-24 00:25:28,883 - Fetching page 125 via API
+2026-12-24 00:25:29,342 - Progress - Page: 125, Total records: 1250
+2026-12-24 00:25:31,345 - Fetching page 126 via API
+2026-12-24 00:25:33,882 - Fetching page 127 via API
+2026-12-24 00:25:36,375 - Fetching page 128 via API
+2026-12-24 00:25:38,875 - Fetching page 129 via API
+2026-12-24 00:25:41,349 - Fetching page 130 via API
+2026-12-24 00:25:41,896 - Progress - Page: 130, Total records: 1300
+2026-12-24 00:25:43,898 - Fetching page 131 via API
+2026-12-24 00:25:46,406 - Fetching page 132 via API
+2026-12-24 00:25:48,972 - Fetching page 133 via API
+2026-12-24 00:25:51,425 - Fetching page 134 via API
+2026-12-24 00:25:53,895 - Fetching page 135 via API
+2026-12-24 00:25:54,456 - Progress - Page: 135, Total records: 1350
+2026-12-24 00:25:56,458 - Fetching page 136 via API
+2026-12-24 00:25:58,969 - Fetching page 137 via API
+2026-12-24 00:26:01,540 - Fetching page 138 via API
+2026-12-24 00:26:04,240 - Fetching page 139 via API
+2026-12-24 00:26:06,719 - Fetching page 140 via API
+2026-12-24 00:26:07,268 - Progress - Page: 140, Total records: 1400
+2026-12-24 00:26:09,270 - Fetching page 141 via API
+2026-12-24 00:26:11,900 - Fetching page 142 via API
+2026-12-24 00:26:14,457 - Fetching page 143 via API
+2026-12-24 00:26:17,069 - Fetching page 144 via API
+2026-12-24 00:26:19,704 - Fetching page 145 via API
+2026-12-24 00:26:20,207 - Progress - Page: 145, Total records: 1450
+2026-12-24 00:26:22,210 - Fetching page 146 via API
+2026-12-24 00:26:24,915 - Fetching page 147 via API
+2026-12-24 00:26:27,482 - Fetching page 148 via API
+2026-12-24 00:26:30,023 - Fetching page 149 via API
+2026-12-24 00:26:32,474 - Fetching page 150 via API
+2026-12-24 00:26:33,002 - Progress - Page: 150, Total records: 1500
+2026-12-24 00:26:35,004 - Fetching page 151 via API
+2026-12-24 00:26:37,883 - Fetching page 152 via API
+2026-12-24 00:26:40,317 - Fetching page 153 via API
+2026-12-24 00:26:42,775 - Fetching page 154 via API
+2026-12-24 00:26:45,250 - Fetching page 155 via API
+2026-12-24 00:26:45,700 - Progress - Page: 155, Total records: 1550
+2026-12-24 00:26:47,702 - Fetching page 156 via API
+2026-12-24 00:26:50,182 - Fetching page 157 via API
+2026-12-24 00:26:52,637 - Fetching page 158 via API
+2026-12-24 00:26:55,096 - Fetching page 159 via API
+2026-12-24 00:26:57,591 - Fetching page 160 via API
+2026-12-24 00:26:58,101 - Progress - Page: 160, Total records: 1600
+2026-12-24 00:27:00,104 - Fetching page 161 via API
+2026-12-24 00:27:03,499 - Fetching page 162 via API
+2026-12-24 00:27:06,014 - Fetching page 163 via API
+2026-12-24 00:27:08,518 - Fetching page 164 via API
+2026-12-24 00:27:10,984 - Fetching page 165 via API
+2026-12-24 00:27:11,460 - Progress - Page: 165, Total records: 1650
+2026-12-24 00:27:13,463 - Fetching page 166 via API
+2026-12-24 00:27:15,954 - Fetching page 167 via API
+2026-12-24 00:27:18,446 - Fetching page 168 via API
+2026-12-24 00:27:20,946 - Fetching page 169 via API
+2026-12-24 00:27:23,409 - Fetching page 170 via API
+2026-12-24 00:27:24,016 - Progress - Page: 170, Total records: 1700
+2026-12-24 00:27:26,018 - Fetching page 171 via API
+2026-12-24 00:27:28,570 - Fetching page 172 via API
+2026-12-24 00:27:31,082 - Fetching page 173 via API
+2026-12-24 00:27:33,651 - Fetching page 174 via API
+2026-12-24 00:27:36,129 - Fetching page 175 via API
+2026-12-24 00:27:36,924 - Progress - Page: 175, Total records: 1750
+2026-12-24 00:27:38,926 - Fetching page 176 via API
+2026-12-24 00:27:41,382 - Fetching page 177 via API
+2026-12-24 00:27:43,882 - Fetching page 178 via API
+2026-12-24 00:27:46,359 - Fetching page 179 via API
+2026-12-24 00:27:48,836 - Fetching page 180 via API
+2026-12-24 00:27:49,562 - Progress - Page: 180, Total records: 1800
+2026-12-24 00:27:51,565 - Fetching page 181 via API
+2026-12-24 00:27:54,536 - Fetching page 182 via API
+2026-12-24 00:27:57,008 - Fetching page 183 via API
+2026-12-24 00:27:59,478 - Fetching page 184 via API
+2026-12-24 00:28:02,012 - Fetching page 185 via API
+2026-12-24 00:28:02,578 - Progress - Page: 185, Total records: 1850
+2026-12-24 00:28:04,580 - Fetching page 186 via API
+2026-12-24 00:28:07,228 - Fetching page 187 via API
+2026-12-24 00:28:09,731 - Fetching page 188 via API
+2026-12-24 00:28:12,215 - Fetching page 189 via API
+2026-12-24 00:28:14,658 - Fetching page 190 via API
+2026-12-24 00:28:15,168 - Progress - Page: 190, Total records: 1900
+2026-12-24 00:28:17,170 - Fetching page 191 via API
+2026-12-24 00:28:19,655 - Fetching page 192 via API
+2026-12-24 00:28:22,360 - Fetching page 193 via API
+2026-12-24 00:28:24,853 - Fetching page 194 via API
+2026-12-24 00:28:27,377 - Fetching page 195 via API
+2026-12-24 00:28:28,326 - Progress - Page: 195, Total records: 1950
+2026-12-24 00:28:30,328 - Fetching page 196 via API
+2026-12-24 00:28:32,794 - Fetching page 197 via API
+2026-12-24 00:28:35,298 - Fetching page 198 via API
+2026-12-24 00:28:37,976 - Fetching page 199 via API
+2026-12-24 00:28:40,444 - Fetching page 200 via API
+2026-12-24 00:28:41,071 - Progress - Page: 200, Total records: 2000
+2026-12-24 00:28:43,073 - Fetching page 201 via API
+2026-12-24 00:28:45,524 - Fetching page 202 via API
+2026-12-24 00:28:48,028 - Fetching page 203 via API
+2026-12-24 00:28:50,635 - Fetching page 204 via API
+2026-12-24 00:28:53,101 - Fetching page 205 via API
+2026-12-24 00:28:53,577 - Progress - Page: 205, Total records: 2050
+2026-12-24 00:28:55,579 - Fetching page 206 via API
+2026-12-24 00:28:58,126 - Fetching page 207 via API
+2026-12-24 00:29:00,638 - Fetching page 208 via API
+2026-12-24 00:29:03,116 - Fetching page 209 via API
+2026-12-24 00:29:05,587 - Fetching page 210 via API
+2026-12-24 00:29:06,161 - Progress - Page: 210, Total records: 2100
+2026-12-24 00:29:08,164 - Fetching page 211 via API
+2026-12-24 00:29:10,602 - Fetching page 212 via API
+2026-12-24 00:29:13,200 - Fetching page 213 via API
+2026-12-24 00:29:15,704 - Fetching page 214 via API
+2026-12-24 00:29:18,172 - Fetching page 215 via API
+2026-12-24 00:29:18,677 - Progress - Page: 215, Total records: 2150
+2026-12-24 00:29:20,679 - Fetching page 216 via API
+2026-12-24 00:29:23,138 - Fetching page 217 via API
+2026-12-24 00:29:25,603 - Fetching page 218 via API
+2026-12-24 00:29:28,142 - Fetching page 219 via API
+2026-12-24 00:29:30,666 - Fetching page 220 via API
+2026-12-24 00:29:31,468 - Progress - Page: 220, Total records: 2200
+2026-12-24 00:29:33,470 - Fetching page 221 via API
+2026-12-24 00:29:35,951 - Fetching page 222 via API
+2026-12-24 00:29:38,424 - Fetching page 223 via API
+2026-12-24 00:29:41,054 - Fetching page 224 via API
+2026-12-24 00:29:43,640 - Fetching page 225 via API
+2026-12-24 00:29:44,127 - Progress - Page: 225, Total records: 2250
+2026-12-24 00:29:46,129 - Fetching page 226 via API
+2026-12-24 00:29:48,632 - Fetching page 227 via API
+2026-12-24 00:29:51,221 - Fetching page 228 via API
+2026-12-24 00:29:53,771 - Fetching page 229 via API
+2026-12-24 00:29:56,320 - Fetching page 230 via API
+2026-12-24 00:29:56,955 - Progress - Page: 230, Total records: 2300
+2026-12-24 00:29:58,957 - Fetching page 231 via API
+2026-12-24 00:30:01,511 - Fetching page 232 via API
+2026-12-24 00:30:04,205 - Fetching page 233 via API
+2026-12-24 00:30:06,909 - Fetching page 234 via API
+2026-12-24 00:30:09,474 - Fetching page 235 via API
+2026-12-24 00:30:09,970 - Progress - Page: 235, Total records: 2350
+2026-12-24 00:30:11,973 - Fetching page 236 via API
+2026-12-24 00:30:14,434 - Fetching page 237 via API
+2026-12-24 00:30:16,992 - Fetching page 238 via API
+2026-12-24 00:30:19,530 - Fetching page 239 via API
+2026-12-24 00:30:22,215 - Fetching page 240 via API
+2026-12-24 00:30:22,857 - Progress - Page: 240, Total records: 2400
+2026-12-24 00:30:24,859 - Fetching page 241 via API
+2026-12-24 00:30:27,373 - Fetching page 242 via API
+2026-12-24 00:30:29,946 - Fetching page 243 via API
+2026-12-24 00:30:32,980 - Fetching page 244 via API
+2026-12-24 00:30:35,434 - Fetching page 245 via API
+2026-12-24 00:30:35,907 - Progress - Page: 245, Total records: 2450
+2026-12-24 00:30:37,909 - Fetching page 246 via API
+2026-12-24 00:30:40,375 - Fetching page 247 via API
+2026-12-24 00:30:42,838 - Fetching page 248 via API
+2026-12-24 00:30:45,355 - Fetching page 249 via API
+2026-12-24 00:30:47,870 - Fetching page 250 via API
+2026-12-24 00:30:48,349 - Progress - Page: 250, Total records: 2500
+2026-12-24 00:30:50,351 - Fetching page 251 via API
+2026-12-24 00:30:52,986 - Fetching page 252 via API
+2026-12-24 00:30:55,780 - Fetching page 253 via API
+2026-12-24 00:30:58,229 - Fetching page 254 via API
+2026-12-24 00:31:00,751 - Fetching page 255 via API
+2026-12-24 00:31:01,268 - Progress - Page: 255, Total records: 2550
+2026-12-24 00:31:03,271 - Fetching page 256 via API
+2026-12-24 00:31:05,739 - Fetching page 257 via API
+2026-12-24 00:31:08,188 - Fetching page 258 via API
+2026-12-24 00:31:10,664 - Fetching page 259 via API
+2026-12-24 00:31:13,174 - Fetching page 260 via API
+2026-12-24 00:31:13,886 - Progress - Page: 260, Total records: 2600
+2026-12-24 00:31:15,888 - Fetching page 261 via API
+2026-12-24 00:31:18,414 - Fetching page 262 via API
+2026-12-24 00:31:20,923 - Fetching page 263 via API
+2026-12-24 00:31:23,412 - Fetching page 264 via API
+2026-12-24 00:31:25,883 - Fetching page 265 via API
+2026-12-24 00:31:26,476 - Progress - Page: 265, Total records: 2650
+2026-12-24 00:31:28,479 - Fetching page 266 via API
+2026-12-24 00:31:28,546 - API error on page 266: Network error: Expecting value: line 1 column 1 (char 0) (error 1/5)
+2026-12-24 00:31:33,551 - Fetching page 266 via API
+2026-12-24 00:31:33,616 - API error on page 266: Network error: Expecting value: line 1 column 1 (char 0) (error 2/5)
+2026-12-24 00:31:38,621 - Fetching page 266 via API
+2026-12-24 00:31:38,688 - API error on page 266: Network error: Expecting value: line 1 column 1 (char 0) (error 3/5)
+2026-12-24 00:31:43,693 - Fetching page 266 via API
+2026-12-24 00:31:43,757 - API error on page 266: Network error: Expecting value: line 1 column 1 (char 0) (error 4/5)
+2026-12-24 00:31:48,763 - Fetching page 266 via API
+2026-12-24 00:31:48,828 - API error on page 266: Network error: Expecting value: line 1 column 1 (char 0) (error 5/5)
+2026-12-24 00:31:48,828 - Error getting records: Network error: Expecting value: line 1 column 1 (char 0)
+2026-12-24 00:31:48,828 - Error in daily check: Network error: Expecting value: line 1 column 1 (char 0)
