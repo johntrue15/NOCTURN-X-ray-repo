@@ -1,14 +1,14 @@
 {
   "current": {
-    "date": "2026-12-20",
-    "timestamp": "2026-12-20T10:06:21.400650+00:00",
-    "total_morphosource_records": 3632,
+    "date": "2026-12-27",
+    "timestamp": "2026-12-27T10:06:27.531564+00:00",
+    "total_morphosource_records": 3700,
     "ct_to_text_analyses": 1114,
     "deep_analyses": 0,
     "ct_errors": 0,
     "daily_runs": 252,
     "monthly_runs": 3,
-    "ct_coverage_pct": 30.7,
+    "ct_coverage_pct": 30.1,
     "deep_coverage_pct": 0.0,
     "error_rate_pct": 0.0,
     "avg_metadata_fields": 3.7
@@ -556,6 +556,20 @@
       "daily_runs": 252,
       "monthly_runs": 3,
       "ct_coverage_pct": 30.7,
+      "deep_coverage_pct": 0.0,
+      "error_rate_pct": 0.0,
+      "avg_metadata_fields": 3.7
+    },
+    {
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T10:06:27.531564+00:00",
+      "total_morphosource_records": 3700,
+      "ct_to_text_analyses": 1114,
+      "deep_analyses": 0,
+      "ct_errors": 0,
+      "daily_runs": 252,
+      "monthly_runs": 3,
+      "ct_coverage_pct": 30.1,
       "deep_coverage_pct": 0.0,
       "error_rate_pct": 0.0,
       "avg_metadata_fields": 3.7
