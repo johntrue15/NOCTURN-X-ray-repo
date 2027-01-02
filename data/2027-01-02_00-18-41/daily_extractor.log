@@ -1,0 +1,150 @@
+2027-01-02 00:18:46,182 - Data directory: data/2027-01-02_00-18-41
+2027-01-02 00:18:46,182 - Output directory: data/2027-01-02_00-18-41
+2027-01-02 00:18:46,182 - Fetch all mode: True
+2027-01-02 00:18:46,183 - Using data directory: data/2027-01-02_00-18-41
+2027-01-02 00:18:46,183 - Looking for previous data in: data
+2027-01-02 00:18:46,195 - Loading previous data from: data/2025-10-06_01-28-33/morphosource_data_complete.json
+2027-01-02 00:18:46,599 - Loaded 108782 records from previous data file
+2027-01-02 00:18:46,599 - Latest stored record ID: 000781814
+2027-01-02 00:18:46,599 - Previous record count: 108782
+2027-01-02 00:18:46,599 - === FULL FETCH MODE: Collecting all records from all pages ===
+2027-01-02 00:18:46,599 - Fetching page 1 via API
+2027-01-02 00:18:49,773 - Fetching page 2 via API
+2027-01-02 00:18:52,327 - Fetching page 3 via API
+2027-01-02 00:18:54,800 - Fetching page 4 via API
+2027-01-02 00:18:57,268 - Fetching page 5 via API
+2027-01-02 00:18:57,706 - Progress - Page: 5, Total records: 50
+2027-01-02 00:18:59,708 - Fetching page 6 via API
+2027-01-02 00:19:02,202 - Fetching page 7 via API
+2027-01-02 00:19:04,672 - Fetching page 8 via API
+2027-01-02 00:19:07,137 - Fetching page 9 via API
+2027-01-02 00:19:09,633 - Fetching page 10 via API
+2027-01-02 00:19:10,117 - Progress - Page: 10, Total records: 100
+2027-01-02 00:19:12,119 - Fetching page 11 via API
+2027-01-02 00:19:14,647 - Fetching page 12 via API
+2027-01-02 00:19:17,113 - Fetching page 13 via API
+2027-01-02 00:19:19,780 - Fetching page 14 via API
+2027-01-02 00:19:22,712 - Fetching page 15 via API
+2027-01-02 00:19:23,242 - Progress - Page: 15, Total records: 150
+2027-01-02 00:19:25,245 - Fetching page 16 via API
+2027-01-02 00:19:27,725 - Fetching page 17 via API
+2027-01-02 00:19:30,161 - Fetching page 18 via API
+2027-01-02 00:19:32,622 - Fetching page 19 via API
+2027-01-02 00:19:35,085 - Fetching page 20 via API
+2027-01-02 00:19:35,549 - Progress - Page: 20, Total records: 200
+2027-01-02 00:19:37,551 - Fetching page 21 via API
+2027-01-02 00:19:40,008 - Fetching page 22 via API
+2027-01-02 00:19:42,512 - Fetching page 23 via API
+2027-01-02 00:19:45,024 - Fetching page 24 via API
+2027-01-02 00:19:47,457 - Fetching page 25 via API
+2027-01-02 00:19:47,936 - Progress - Page: 25, Total records: 250
+2027-01-02 00:19:49,938 - Fetching page 26 via API
+2027-01-02 00:19:52,680 - Fetching page 27 via API
+2027-01-02 00:19:55,142 - Fetching page 28 via API
+2027-01-02 00:19:57,657 - Fetching page 29 via API
+2027-01-02 00:20:00,132 - Fetching page 30 via API
+2027-01-02 00:20:00,605 - Progress - Page: 30, Total records: 300
+2027-01-02 00:20:02,607 - Fetching page 31 via API
+2027-01-02 00:20:05,080 - Fetching page 32 via API
+2027-01-02 00:20:07,618 - Fetching page 33 via API
+2027-01-02 00:20:10,157 - Fetching page 34 via API
+2027-01-02 00:20:12,628 - Fetching page 35 via API
+2027-01-02 00:20:13,140 - Progress - Page: 35, Total records: 350
+2027-01-02 00:20:15,143 - Fetching page 36 via API
+2027-01-02 00:20:17,641 - Fetching page 37 via API
+2027-01-02 00:20:20,083 - Fetching page 38 via API
+2027-01-02 00:20:22,566 - Fetching page 39 via API
+2027-01-02 00:20:25,062 - Fetching page 40 via API
+2027-01-02 00:20:25,561 - Progress - Page: 40, Total records: 400
+2027-01-02 00:20:27,563 - Fetching page 41 via API
+2027-01-02 00:20:30,075 - Fetching page 42 via API
+2027-01-02 00:20:32,522 - Fetching page 43 via API
+2027-01-02 00:20:35,062 - Fetching page 44 via API
+2027-01-02 00:20:37,496 - Fetching page 45 via API
+2027-01-02 00:20:37,952 - Progress - Page: 45, Total records: 450
+2027-01-02 00:20:39,954 - Fetching page 46 via API
+2027-01-02 00:20:42,431 - Fetching page 47 via API
+2027-01-02 00:20:44,930 - Fetching page 48 via API
+2027-01-02 00:20:47,817 - Fetching page 49 via API
+2027-01-02 00:20:50,330 - Fetching page 50 via API
+2027-01-02 00:20:50,991 - Progress - Page: 50, Total records: 500
+2027-01-02 00:20:52,994 - Fetching page 51 via API
+2027-01-02 00:20:55,471 - Fetching page 52 via API
+2027-01-02 00:20:57,913 - Fetching page 53 via API
+2027-01-02 00:21:00,353 - Fetching page 54 via API
+2027-01-02 00:21:02,917 - Fetching page 55 via API
+2027-01-02 00:21:03,465 - Progress - Page: 55, Total records: 550
+2027-01-02 00:21:05,468 - Fetching page 56 via API
+2027-01-02 00:21:07,948 - Fetching page 57 via API
+2027-01-02 00:21:11,263 - Fetching page 58 via API
+2027-01-02 00:21:13,722 - Fetching page 59 via API
+2027-01-02 00:21:16,246 - Fetching page 60 via API
+2027-01-02 00:21:16,785 - Progress - Page: 60, Total records: 600
+2027-01-02 00:21:18,787 - Fetching page 61 via API
+2027-01-02 00:21:21,271 - Fetching page 62 via API
+2027-01-02 00:21:23,749 - Fetching page 63 via API
+2027-01-02 00:21:26,407 - Fetching page 64 via API
+2027-01-02 00:21:28,850 - Fetching page 65 via API
+2027-01-02 00:21:29,283 - Progress - Page: 65, Total records: 650
+2027-01-02 00:21:31,285 - Fetching page 66 via API
+2027-01-02 00:21:34,004 - Fetching page 67 via API
+2027-01-02 00:21:36,448 - Fetching page 68 via API
+2027-01-02 00:21:38,907 - Fetching page 69 via API
+2027-01-02 00:21:41,415 - Fetching page 70 via API
+2027-01-02 00:21:42,228 - Progress - Page: 70, Total records: 700
+2027-01-02 00:21:44,230 - Fetching page 71 via API
+2027-01-02 00:21:46,686 - Fetching page 72 via API
+2027-01-02 00:21:49,186 - Fetching page 73 via API
+2027-01-02 00:21:51,669 - Fetching page 74 via API
+2027-01-02 00:21:54,118 - Fetching page 75 via API
+2027-01-02 00:21:54,596 - Progress - Page: 75, Total records: 750
+2027-01-02 00:21:56,598 - Fetching page 76 via API
+2027-01-02 00:21:59,096 - Fetching page 77 via API
+2027-01-02 00:22:01,622 - Fetching page 78 via API
+2027-01-02 00:22:04,318 - Fetching page 79 via API
+2027-01-02 00:22:06,761 - Fetching page 80 via API
+2027-01-02 00:22:07,231 - Progress - Page: 80, Total records: 800
+2027-01-02 00:22:09,234 - Fetching page 81 via API
+2027-01-02 00:22:11,798 - Fetching page 82 via API
+2027-01-02 00:22:14,254 - Fetching page 83 via API
+2027-01-02 00:22:16,698 - Fetching page 84 via API
+2027-01-02 00:22:19,899 - Fetching page 85 via API
+2027-01-02 00:22:21,195 - Progress - Page: 85, Total records: 850
+2027-01-02 00:22:23,198 - Fetching page 86 via API
+2027-01-02 00:22:25,643 - Fetching page 87 via API
+2027-01-02 00:22:28,088 - Fetching page 88 via API
+2027-01-02 00:22:30,542 - Fetching page 89 via API
+2027-01-02 00:22:32,993 - Fetching page 90 via API
+2027-01-02 00:22:33,470 - Progress - Page: 90, Total records: 900
+2027-01-02 00:22:35,472 - Fetching page 91 via API
+2027-01-02 00:22:37,968 - Fetching page 92 via API
+2027-01-02 00:22:41,457 - Fetching page 93 via API
+2027-01-02 00:22:44,096 - Fetching page 94 via API
+2027-01-02 00:22:48,575 - Fetching page 95 via API
+2027-01-02 00:22:49,035 - Progress - Page: 95, Total records: 950
+2027-01-02 00:22:51,037 - Fetching page 96 via API
+2027-01-02 00:22:53,615 - Fetching page 97 via API
+2027-01-02 00:22:56,965 - Fetching page 98 via API
+2027-01-02 00:22:59,673 - Fetching page 99 via API
+2027-01-02 00:23:02,226 - Fetching page 100 via API
+2027-01-02 00:23:02,852 - Progress - Page: 100, Total records: 1000
+2027-01-02 00:23:04,854 - Fetching page 101 via API
+2027-01-02 00:23:07,379 - Fetching page 102 via API
+2027-01-02 00:23:09,890 - Fetching page 103 via API
+2027-01-02 00:23:12,475 - Fetching page 104 via API
+2027-01-02 00:23:15,238 - Fetching page 105 via API
+2027-01-02 00:23:15,822 - Progress - Page: 105, Total records: 1050
+2027-01-02 00:23:17,824 - Fetching page 106 via API
+2027-01-02 00:23:20,297 - Fetching page 107 via API
+2027-01-02 00:23:22,801 - Fetching page 108 via API
+2027-01-02 00:23:22,868 - API error on page 108: Network error: Expecting value: line 1 column 1 (char 0) (error 1/5)
+2027-01-02 00:23:27,873 - Fetching page 108 via API
+2027-01-02 00:23:27,940 - API error on page 108: Network error: Expecting value: line 1 column 1 (char 0) (error 2/5)
+2027-01-02 00:23:32,945 - Fetching page 108 via API
+2027-01-02 00:23:33,015 - API error on page 108: Network error: Expecting value: line 1 column 1 (char 0) (error 3/5)
+2027-01-02 00:23:38,020 - Fetching page 108 via API
+2027-01-02 00:23:38,085 - API error on page 108: Network error: Expecting value: line 1 column 1 (char 0) (error 4/5)
+2027-01-02 00:23:43,090 - Fetching page 108 via API
+2027-01-02 00:23:43,162 - API error on page 108: Network error: Expecting value: line 1 column 1 (char 0) (error 5/5)
+2027-01-02 00:23:43,163 - Error getting records: Network error: Expecting value: line 1 column 1 (char 0)
+2027-01-02 00:23:43,163 - Error in daily check: Network error: Expecting value: line 1 column 1 (char 0)
